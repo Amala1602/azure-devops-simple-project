@@ -1,0 +1,11 @@
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- script: |
+    echo "Azure DevOps pipeline started"
+    echo "Building application..."
+  displayName: 'Build Application'
